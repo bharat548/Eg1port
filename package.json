@@ -1,0 +1,44 @@
+{
+  "name": "eg1port",
+  "version": "1.0.0",
+  "description": "OgiEats Landing Page",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "webpack --mode=production --config webpack.config.js",
+    "start": "webpack serve --mode=development --config webpack.config.js",
+    "lint": "eslint src --ext .js,.jsx,.ts,.tsx"
+  },
+  "keywords": [],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-refresh-webpack-plugin": "^0.1.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@babel/preset-react": "^7.29.7",
+    "babel-jest": "^27.3.1",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^6.6.1",
+    "eslint": "^8.57.1",
+    "html-webpack-plugin": "^5.5.2",
+    "jest": "^27.3.1",
+    "react-test-renderer": "^17.0.2",
+    "style-loader": "^3.3.3",
+    "webpack": "^5.74.0",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.11.1"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "testMatch": [
+      "**/__tests__/**/*.test.js",
+      "**/?(*.)+(spec|test).js"
+    ],
+    "collectCoverage": true
+  }
+}
